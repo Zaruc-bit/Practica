@@ -1,0 +1,7 @@
+services:
+  web:
+    build: ./web
+    container_name: app_leo
+    ports:
+      - "8080:80"
+    restart: always
